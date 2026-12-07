@@ -4,7 +4,7 @@ A browser-based AI hand control experience built with MediaPipe Hand Landmarker 
 **
 
 
-Website is live here : https://preetham078.github.io/3DHandges/
+Website is live here : https://preethamshaiva.github.io/3DHandges/
 
 ## Features
 
